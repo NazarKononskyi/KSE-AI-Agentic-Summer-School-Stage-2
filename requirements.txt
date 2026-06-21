@@ -1,0 +1,15 @@
+# Core data handling
+pandas==2.2.3
+numpy==1.26.4
+
+# Time series: STL decomposition, ADF test, ACF/PACF, SARIMA
+statsmodels==0.14.4
+
+# Plotting
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# Local CSV loading needs none of the below; only used by the optional live-API path
+# and for loading secrets safely.
+requests==2.32.3
+python-dotenv==1.0.1

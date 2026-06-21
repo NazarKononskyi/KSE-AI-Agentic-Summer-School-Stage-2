@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Secrets -- never commit a real token
+.env
+
+# Large / regenerable data: the small bundled sample is the exception.
+data/*
+!data/sample_alerts.csv
+!data/README.md
+
+# Generated outputs
+outputs/figures/*.png
+outputs/figures/*.svg
+
+# OS / editor cruft
+.DS_Store
+.ipynb_checkpoints/
+.vscode/
+.idea/
